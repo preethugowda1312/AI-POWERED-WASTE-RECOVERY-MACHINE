@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+
+# Python / FastAPI backend artifacts
+__pycache__/
+*.py[cod]
+backend/*.db
+backend/*.sqlite3
+.venv/
+venv/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.log
