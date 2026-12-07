@@ -2,6 +2,7 @@
 node_modules/
 dist/
 .vite/
+.vercel/
 
 # Local environment secrets
 .env
@@ -20,3 +21,5 @@ venv/
 .DS_Store
 Thumbs.db
 *.log
+
+.vercel

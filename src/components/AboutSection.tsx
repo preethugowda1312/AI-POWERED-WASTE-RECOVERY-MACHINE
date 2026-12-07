@@ -17,6 +17,9 @@ import {
 
 const PROJECT_LIVE_URL =
   (import.meta.env.VITE_LIVE_PROJECT_URL as string | undefined)?.trim() ||
+  'https://waste-recovery-machine.vercel.app';
+
+const PROJECT_REPO_URL =
   'https://github.com/preethugowda1312/AI-POWERED-WASTE-RECOVERY-MACHINE';
 
 const PIPELINE_STEPS = [
@@ -77,7 +80,7 @@ export function AboutSection() {
             </div>
 
             <p className="mt-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-              Access the full Waste Recovery Machine source code, pretrained ONNX models, FastAPI backend, and deployment documentation:
+              Access the live HTTPS deployment (camera-enabled) and the full source repository, ONNX models, and FastAPI backend:
             </p>
 
             <a
@@ -97,7 +100,16 @@ export function AboutSection() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-xl bg-[#0B3D2E] px-4 py-2 text-xs font-semibold text-white transition hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500"
               >
-                <span>Open Project Link</span>
+                <span>Open Live Site</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href={PROJECT_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-white/15 dark:bg-white/5 dark:text-slate-200 dark:hover:bg-white/10"
+              >
+                <span>GitHub Repo</span>
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
               <button
